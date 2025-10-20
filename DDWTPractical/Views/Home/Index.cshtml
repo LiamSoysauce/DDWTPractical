@@ -1,0 +1,9 @@
+﻿<h2 class="text-center">Home</h2>
+
+@{
+    var db = Database.Open("AmazonOrders");
+
+    var sql = "SELECT * FROM Itemss ORDER BY itemName ASC";
+
+    var data = sql.db.Query(sql);
+}
